@@ -1,0 +1,220 @@
+{
+  "slug": "fulloldproblemscatalog-marcusblockpermanent-conjecture",
+  "problem_id": "fc-6adcbe13-marcusblockpermanent-conjecture-d5f4e81ca912877d41c9479d0ddb32fe-problem",
+  "reward_target_id": "fc-target:FullOldProblemsCatalog.MarcusBlockPermanent.conjecture",
+  "classification": "DIRECT_PROP",
+  "archived_source_theorem": "FullOldProblemsCatalog.MarcusBlockPermanent.conjecture",
+  "archived_source_module": "FormalConjectures.HistoricalOpen.MarcusBlockPermanent",
+  "archived_source_path": "FormalConjectures/HistoricalOpen/MarcusBlockPermanent.lean",
+  "source_revision": "6adcbe13652f4e7c69ad02a783465ae2a99d5cb3",
+  "upstream_base_revision": "7d1a8c9912747679d0093f6d1216420c33ee5ffa",
+  "audit_patch_sha256": "352280407fbbe83e636aa07a5c090aab15c6353c7cd77c0491284cd40df51275",
+  "tasks_revision": "f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+  "source_type_pretty": "FullOldProblems.MarcusBlockPermanent",
+  "source_references": [
+    "[Source 1](https://arxiv.org/html/2202.01867v1)",
+    "[Source 2](https://yair-lavi.com/mincs-list/conjecture-9/index.html)",
+    "[Source 3](https://doi.org/10.1080/00029890.1965.11970575)"
+  ],
+  "source_problem_urls": [
+    "https://arxiv.org/html/2202.01867v1",
+    "https://yair-lavi.com/mincs-list/conjecture-9/index.html",
+    "https://doi.org/10.1080/00029890.1965.11970575"
+  ],
+  "environments_by_sha256": {
+    "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2": {
+      "comparator_commit": "32bd61da1d68fbaa310234964e9b820b03a0f82f",
+      "generator_version": "fc-task-generator-v2.0",
+      "lake_packages": [
+        [
+          "Cli",
+          "2842b9871b04862f944c032e34052cb9448ccb71"
+        ],
+        [
+          "LeanSearchClient",
+          "95e037bfdc31d3916ac615446847fb01960e2719"
+        ],
+        [
+          "Qq",
+          "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334"
+        ],
+        [
+          "aesop",
+          "75d936c7af167cc93fac0d31237682fc2204591d"
+        ],
+        [
+          "batteries",
+          "ed9b316aabe389fec1ef43c3326ab48c7e59be42"
+        ],
+        [
+          "importGraph",
+          "10930f8138f0462dbd744a91fc03a16fae0e046f"
+        ],
+        [
+          "mathlib",
+          "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+        ],
+        [
+          "plausible",
+          "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912"
+        ],
+        [
+          "proofwidgets",
+          "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+        ]
+      ],
+      "lean4export_commit": "6cea97789dc088ea47fcea15692db85685aedac5",
+      "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "schema_version": 1,
+      "task_support_sha256": "sha256:58a80a223dbd7383d92eb2a57b1ec207c0991131a1a1bf24585a4452777c257e",
+      "verification_policy": {
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "static_policy_sha256": "sha256:881edec4c5d015eba055312e94554c8e6db2c5f23336374f483f6500d6e8be13",
+        "version": "fc-verification-policy-v1"
+      },
+      "workspace_template_sha256": "sha256:e67396023f995786c5b89ac5720ae8581c07b4d6a912892386b9437723e1f539"
+    }
+  },
+  "modes": [
+    {
+      "task_id": "fc-v2-marcusblockpermanent-conjecture-bb5da75b49e229542d7e915f-formalized",
+      "task_mode": "formalized",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-marcusblockpermanent-conjecture-bb5da75b49e229542d7e915f-formalized",
+      "challenge_path": "targets/fulloldproblemscatalog-marcusblockpermanent-conjecture/formalized/Challenge.lean",
+      "challenge_sha256": "sha256:e0f21b7adb6d70f84a22d915f98496313e3daa99739f672ae11169de86856f36",
+      "published_challenge_sha256": "sha256:e0f21b7adb6d70f84a22d915f98496313e3daa99739f672ae11169de86856f36",
+      "task_bundle_sha256": "sha256:58e8ed64b6f16c0fe0971b9cf55e8608215e16ffa0200c59b2964aec7924093e",
+      "computed_bundle_sha256": "sha256:58e8ed64b6f16c0fe0971b9cf55e8608215e16ffa0200c59b2964aec7924093e",
+      "target_type_sha256s": [
+        "sha256:3cea3965a3dca3c5e49d76698817b492adca7ada5c3ea79c99b796b2ccc972b4"
+      ],
+      "source_type_sha256": "sha256:3cea3965a3dca3c5e49d76698817b492adca7ada5c3ea79c99b796b2ccc972b4",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.HistoricalOpen.MarcusBlockPermanent",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "FullOldProblemsCatalog.MarcusBlockPermanent.conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:6fe81bdbdaf615bbcb3ddd381fd3fe34c4436b831bac5f15111331256028fc13",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:FullOldProblemsCatalog.MarcusBlockPermanent.conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    },
+    {
+      "task_id": "fc-v2-marcusblockpermanent-conjecture-eee47fa1c68d0ed5e6e5e043-counterexample",
+      "task_mode": "counterexample",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-marcusblockpermanent-conjecture-eee47fa1c68d0ed5e6e5e043-counterexample",
+      "challenge_path": "targets/fulloldproblemscatalog-marcusblockpermanent-conjecture/counterexample/Challenge.lean",
+      "challenge_sha256": "sha256:cc4c3785caba2a0cf31068b8755b8e2c77fe2149ddf158ebbe4c500416aaec0b",
+      "published_challenge_sha256": "sha256:cc4c3785caba2a0cf31068b8755b8e2c77fe2149ddf158ebbe4c500416aaec0b",
+      "task_bundle_sha256": "sha256:23d2d24dbe65f79704081889fa06e74e61b4c57d570673a1bc22ce876cef8432",
+      "computed_bundle_sha256": "sha256:23d2d24dbe65f79704081889fa06e74e61b4c57d570673a1bc22ce876cef8432",
+      "target_type_sha256s": [
+        "sha256:7daa27e964211e00e2376b6c36cc999dfc7a5381f92fd86bc4fc2d36068b5709"
+      ],
+      "source_type_sha256": "sha256:3cea3965a3dca3c5e49d76698817b492adca7ada5c3ea79c99b796b2ccc972b4",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.HistoricalOpen.MarcusBlockPermanent",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "FullOldProblemsCatalog.MarcusBlockPermanent.conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:6fe81bdbdaf615bbcb3ddd381fd3fe34c4436b831bac5f15111331256028fc13",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:FullOldProblemsCatalog.MarcusBlockPermanent.conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    }
+  ],
+  "evidence": {
+    "api_page": {
+      "url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "http_status": 200,
+      "effective_url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "observed_at_utc": "2026-11-26T09:19:48Z",
+      "statuses": [
+        200
+      ],
+      "curl_exit_code": 0
+    },
+    "api_detail_url": "https://conjectures.io/v1/catalog/conjectures/fulloldproblemscatalog-marcusblockpermanent-conjecture",
+    "api_detail_observation": null,
+    "archive_url": "https://codeload.github.com/conjectures-io/conjectures-tasks/tar.gz/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+    "miner_tasks_url": "https://conjectures.io/v1/tasks",
+    "bundle_digest_algorithm": "https://github.com/conjectures-io/conjectures-validator/blob/main/verifier/hashing.py"
+  },
+  "omissions": []
+}

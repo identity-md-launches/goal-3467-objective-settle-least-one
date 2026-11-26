@@ -1,0 +1,216 @@
+{
+  "slug": "erdos932-erdos-932",
+  "problem_id": "fc-6adcbe13-erdos932-erdos-932-bc300078ba249b50ab55bd6307854c06-problem",
+  "reward_target_id": "fc-target:Erdos932.erdos_932",
+  "classification": "DIRECT_PROP",
+  "archived_source_theorem": "Erdos932.erdos_932",
+  "archived_source_module": "FormalConjectures.ErdosProblems.«932»",
+  "archived_source_path": "FormalConjectures/ErdosProblems/932.lean",
+  "source_revision": "6adcbe13652f4e7c69ad02a783465ae2a99d5cb3",
+  "upstream_base_revision": "7d1a8c9912747679d0093f6d1216420c33ee5ffa",
+  "audit_patch_sha256": "352280407fbbe83e636aa07a5c090aab15c6353c7cd77c0491284cd40df51275",
+  "tasks_revision": "f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+  "source_type_pretty": "{r |\n    2 ≤\n      {m ∈ Finset.Ioo (Nat.nth Nat.Prime r) (Nat.nth Nat.Prime r.succ) |\n          m.maxPrimeFac < Nat.nth Nat.Prime r.succ - Nat.nth Nat.Prime r}.card}.Infinite",
+  "source_references": [
+    "[erdosproblems.com/932](https://www.erdosproblems.com/932)"
+  ],
+  "source_problem_urls": [
+    "https://www.erdosproblems.com/932"
+  ],
+  "environments_by_sha256": {
+    "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2": {
+      "comparator_commit": "32bd61da1d68fbaa310234964e9b820b03a0f82f",
+      "generator_version": "fc-task-generator-v2.0",
+      "lake_packages": [
+        [
+          "Cli",
+          "2842b9871b04862f944c032e34052cb9448ccb71"
+        ],
+        [
+          "LeanSearchClient",
+          "95e037bfdc31d3916ac615446847fb01960e2719"
+        ],
+        [
+          "Qq",
+          "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334"
+        ],
+        [
+          "aesop",
+          "75d936c7af167cc93fac0d31237682fc2204591d"
+        ],
+        [
+          "batteries",
+          "ed9b316aabe389fec1ef43c3326ab48c7e59be42"
+        ],
+        [
+          "importGraph",
+          "10930f8138f0462dbd744a91fc03a16fae0e046f"
+        ],
+        [
+          "mathlib",
+          "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+        ],
+        [
+          "plausible",
+          "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912"
+        ],
+        [
+          "proofwidgets",
+          "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+        ]
+      ],
+      "lean4export_commit": "6cea97789dc088ea47fcea15692db85685aedac5",
+      "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "schema_version": 1,
+      "task_support_sha256": "sha256:58a80a223dbd7383d92eb2a57b1ec207c0991131a1a1bf24585a4452777c257e",
+      "verification_policy": {
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "static_policy_sha256": "sha256:881edec4c5d015eba055312e94554c8e6db2c5f23336374f483f6500d6e8be13",
+        "version": "fc-verification-policy-v1"
+      },
+      "workspace_template_sha256": "sha256:e67396023f995786c5b89ac5720ae8581c07b4d6a912892386b9437723e1f539"
+    }
+  },
+  "modes": [
+    {
+      "task_id": "fc-v2-erdos932-erdos-932-34ba81496731cffa8fe03639-formalized",
+      "task_mode": "formalized",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-erdos932-erdos-932-34ba81496731cffa8fe03639-formalized",
+      "challenge_path": "targets/erdos932-erdos-932/formalized/Challenge.lean",
+      "challenge_sha256": "sha256:795a4827be3066b5cd6ea8b0df02c3415cef48c09749bfb6dfd8160f5cbf5d25",
+      "published_challenge_sha256": "sha256:795a4827be3066b5cd6ea8b0df02c3415cef48c09749bfb6dfd8160f5cbf5d25",
+      "task_bundle_sha256": "sha256:e4749201f120c7bf3b916a3fe3c7551c9959289fea785d696fd806b85579fc4a",
+      "computed_bundle_sha256": "sha256:e4749201f120c7bf3b916a3fe3c7551c9959289fea785d696fd806b85579fc4a",
+      "target_type_sha256s": [
+        "sha256:0d6f116dffd63d9df4c15f481afadf57c6bc4f160f2f862a7450bd95be43269f"
+      ],
+      "source_type_sha256": "sha256:0d6f116dffd63d9df4c15f481afadf57c6bc4f160f2f862a7450bd95be43269f",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.ErdosProblems.«932»",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "Erdos932.erdos_932"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:55051af40ee649af0bc62b0932fe86be3aaa4c3cbec356d9cf7c1bc07654acbc",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:Erdos932.erdos_932"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    },
+    {
+      "task_id": "fc-v2-erdos932-erdos-932-f81c1ef8d390e3256418d042-counterexample",
+      "task_mode": "counterexample",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-erdos932-erdos-932-f81c1ef8d390e3256418d042-counterexample",
+      "challenge_path": "targets/erdos932-erdos-932/counterexample/Challenge.lean",
+      "challenge_sha256": "sha256:f5cb503d94b6d2a6915438ad71c146e92dcda855f9934b80ad36cf26bc951023",
+      "published_challenge_sha256": "sha256:f5cb503d94b6d2a6915438ad71c146e92dcda855f9934b80ad36cf26bc951023",
+      "task_bundle_sha256": "sha256:88e615f40c57b51ee5615ea7aa3b0a820e6db1ed4429102478b1094d4fbaaf4d",
+      "computed_bundle_sha256": "sha256:88e615f40c57b51ee5615ea7aa3b0a820e6db1ed4429102478b1094d4fbaaf4d",
+      "target_type_sha256s": [
+        "sha256:ae6bf02fa1dfde7563aedffc296079d4493643e15add2f87a20b738ad6dacc4b"
+      ],
+      "source_type_sha256": "sha256:0d6f116dffd63d9df4c15f481afadf57c6bc4f160f2f862a7450bd95be43269f",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.ErdosProblems.«932»",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "Erdos932.erdos_932"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:55051af40ee649af0bc62b0932fe86be3aaa4c3cbec356d9cf7c1bc07654acbc",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:Erdos932.erdos_932"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    }
+  ],
+  "evidence": {
+    "api_page": {
+      "url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "http_status": 200,
+      "effective_url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "observed_at_utc": "2026-11-26T09:19:48Z",
+      "statuses": [
+        200
+      ],
+      "curl_exit_code": 0
+    },
+    "api_detail_url": "https://conjectures.io/v1/catalog/conjectures/erdos932-erdos-932",
+    "api_detail_observation": null,
+    "archive_url": "https://codeload.github.com/conjectures-io/conjectures-tasks/tar.gz/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+    "miner_tasks_url": "https://conjectures.io/v1/tasks",
+    "bundle_digest_algorithm": "https://github.com/conjectures-io/conjectures-validator/blob/main/verifier/hashing.py"
+  },
+  "omissions": []
+}

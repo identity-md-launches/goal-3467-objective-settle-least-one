@@ -1,0 +1,220 @@
+{
+  "slug": "mersenne-catalans-mersenne-conjecture",
+  "problem_id": "fc-6adcbe13-mersenne-catalans-mersenne-conjecture-08eee13a35dc63008fe7db9116c63632-problem",
+  "reward_target_id": "fc-target:Mersenne.catalans_mersenne_conjecture",
+  "classification": "DIRECT_PROP",
+  "archived_source_theorem": "Mersenne.catalans_mersenne_conjecture",
+  "archived_source_module": "FormalConjectures.Wikipedia.Mersenne",
+  "archived_source_path": "FormalConjectures/Wikipedia/Mersenne.lean",
+  "source_revision": "6adcbe13652f4e7c69ad02a783465ae2a99d5cb3",
+  "upstream_base_revision": "7d1a8c9912747679d0093f6d1216420c33ee5ffa",
+  "audit_patch_sha256": "352280407fbbe83e636aa07a5c090aab15c6353c7cd77c0491284cd40df51275",
+  "tasks_revision": "f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+  "source_type_pretty": "True ↔ ∀ n ≥ 5, Nat.Prime (Mersenne.catalanMersenne n)",
+  "source_references": [
+    "[Wikipedia: Mersenne conjectures](https://en.wikipedia.org/wiki/Mersenne_conjectures)",
+    "[Wikipedia: Catalan's Mersenne conjecture](https://en.wikipedia.org/wiki/Catalan%27s_Mersenne_conjecture)",
+    "[MathWorld: Catalan-Mersenne Number](https://mathworld.wolfram.com/Catalan-MersenneNumber.html)"
+  ],
+  "source_problem_urls": [
+    "https://en.wikipedia.org/wiki/Mersenne_conjectures",
+    "https://en.wikipedia.org/wiki/Catalan%27s_Mersenne_conjecture",
+    "https://mathworld.wolfram.com/Catalan-MersenneNumber.html"
+  ],
+  "environments_by_sha256": {
+    "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2": {
+      "comparator_commit": "32bd61da1d68fbaa310234964e9b820b03a0f82f",
+      "generator_version": "fc-task-generator-v2.0",
+      "lake_packages": [
+        [
+          "Cli",
+          "2842b9871b04862f944c032e34052cb9448ccb71"
+        ],
+        [
+          "LeanSearchClient",
+          "95e037bfdc31d3916ac615446847fb01960e2719"
+        ],
+        [
+          "Qq",
+          "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334"
+        ],
+        [
+          "aesop",
+          "75d936c7af167cc93fac0d31237682fc2204591d"
+        ],
+        [
+          "batteries",
+          "ed9b316aabe389fec1ef43c3326ab48c7e59be42"
+        ],
+        [
+          "importGraph",
+          "10930f8138f0462dbd744a91fc03a16fae0e046f"
+        ],
+        [
+          "mathlib",
+          "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+        ],
+        [
+          "plausible",
+          "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912"
+        ],
+        [
+          "proofwidgets",
+          "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+        ]
+      ],
+      "lean4export_commit": "6cea97789dc088ea47fcea15692db85685aedac5",
+      "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "schema_version": 1,
+      "task_support_sha256": "sha256:58a80a223dbd7383d92eb2a57b1ec207c0991131a1a1bf24585a4452777c257e",
+      "verification_policy": {
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "static_policy_sha256": "sha256:881edec4c5d015eba055312e94554c8e6db2c5f23336374f483f6500d6e8be13",
+        "version": "fc-verification-policy-v1"
+      },
+      "workspace_template_sha256": "sha256:e67396023f995786c5b89ac5720ae8581c07b4d6a912892386b9437723e1f539"
+    }
+  },
+  "modes": [
+    {
+      "task_id": "fc-v2-mersenne-catalans-mersenne-conjecture-8a067766d10247f2ffd27593-formalized",
+      "task_mode": "formalized",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-mersenne-catalans-mersenne-conjecture-8a067766d10247f2ffd27593-formalized",
+      "challenge_path": "targets/mersenne-catalans-mersenne-conjecture/formalized/Challenge.lean",
+      "challenge_sha256": "sha256:d66fadf5b644bd17c94d0da31887e280041dea216d4f5adffa036d28f70c7d77",
+      "published_challenge_sha256": "sha256:d66fadf5b644bd17c94d0da31887e280041dea216d4f5adffa036d28f70c7d77",
+      "task_bundle_sha256": "sha256:0effc8ce048a9a25a41f6d841887de543ad82d350852dc3a82a0f8e559951f7b",
+      "computed_bundle_sha256": "sha256:0effc8ce048a9a25a41f6d841887de543ad82d350852dc3a82a0f8e559951f7b",
+      "target_type_sha256s": [
+        "sha256:a662844068c742514faec02e1721673403421b3d98fa27f963d7fd888f5f8e04"
+      ],
+      "source_type_sha256": "sha256:a662844068c742514faec02e1721673403421b3d98fa27f963d7fd888f5f8e04",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.Wikipedia.Mersenne",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "Mersenne.catalans_mersenne_conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:49351a0f9268aa815697a79a68884ab83d8424c00f8a2fa24ba3b8c2a05a9f56",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:Mersenne.catalans_mersenne_conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    },
+    {
+      "task_id": "fc-v2-mersenne-catalans-mersenne-conjecture-54effd4a845e6bbf4b7b75af-counterexample",
+      "task_mode": "counterexample",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-mersenne-catalans-mersenne-conjecture-54effd4a845e6bbf4b7b75af-counterexample",
+      "challenge_path": "targets/mersenne-catalans-mersenne-conjecture/counterexample/Challenge.lean",
+      "challenge_sha256": "sha256:1c96867a08a8a075b994637a2b40c88663dfcaeac2751a14fbd6f679f33607cf",
+      "published_challenge_sha256": "sha256:1c96867a08a8a075b994637a2b40c88663dfcaeac2751a14fbd6f679f33607cf",
+      "task_bundle_sha256": "sha256:c183fb6663f3ac7be9b0b024a54127a71dc6ef095f8cbb98227cab33cfec0bf3",
+      "computed_bundle_sha256": "sha256:c183fb6663f3ac7be9b0b024a54127a71dc6ef095f8cbb98227cab33cfec0bf3",
+      "target_type_sha256s": [
+        "sha256:3a6854303604f65d28e5d4fa8af6b47254de411177c31708a941eab89065b262"
+      ],
+      "source_type_sha256": "sha256:a662844068c742514faec02e1721673403421b3d98fa27f963d7fd888f5f8e04",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.Wikipedia.Mersenne",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "Mersenne.catalans_mersenne_conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:49351a0f9268aa815697a79a68884ab83d8424c00f8a2fa24ba3b8c2a05a9f56",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:Mersenne.catalans_mersenne_conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    }
+  ],
+  "evidence": {
+    "api_page": {
+      "url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=300",
+      "http_status": 200,
+      "effective_url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=300",
+      "observed_at_utc": "2026-11-26T09:19:49Z",
+      "statuses": [
+        200
+      ],
+      "curl_exit_code": 0
+    },
+    "api_detail_url": "https://conjectures.io/v1/catalog/conjectures/mersenne-catalans-mersenne-conjecture",
+    "api_detail_observation": null,
+    "archive_url": "https://codeload.github.com/conjectures-io/conjectures-tasks/tar.gz/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+    "miner_tasks_url": "https://conjectures.io/v1/tasks",
+    "bundle_digest_algorithm": "https://github.com/conjectures-io/conjectures-validator/blob/main/verifier/hashing.py"
+  },
+  "omissions": []
+}

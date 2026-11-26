@@ -1,0 +1,214 @@
+{
+  "slug": "math30catalog-source20",
+  "problem_id": "fc-6adcbe13-math30catalog-source20-c78822318c2928b140ecb8dbfee3e249-problem",
+  "reward_target_id": "fc-target:Math30Catalog.source20",
+  "classification": "DIRECT_PROP",
+  "archived_source_theorem": "Math30Catalog.source20",
+  "archived_source_module": "FormalConjectures.ResearchTargets.Math30",
+  "archived_source_path": "FormalConjectures/ResearchTargets/Math30.lean",
+  "source_revision": "6adcbe13652f4e7c69ad02a783465ae2a99d5cb3",
+  "upstream_base_revision": "7d1a8c9912747679d0093f6d1216420c33ee5ffa",
+  "audit_patch_sha256": "352280407fbbe83e636aa07a5c090aab15c6353c7cd77c0491284cd40df51275",
+  "tasks_revision": "f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+  "source_type_pretty": "Math30.MatrixBoolean.Statement20",
+  "source_references": [],
+  "source_problem_urls": [
+    "https://arxiv.org/abs/2005.00566v2"
+  ],
+  "environments_by_sha256": {
+    "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2": {
+      "comparator_commit": "32bd61da1d68fbaa310234964e9b820b03a0f82f",
+      "generator_version": "fc-task-generator-v2.0",
+      "lake_packages": [
+        [
+          "Cli",
+          "2842b9871b04862f944c032e34052cb9448ccb71"
+        ],
+        [
+          "LeanSearchClient",
+          "95e037bfdc31d3916ac615446847fb01960e2719"
+        ],
+        [
+          "Qq",
+          "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334"
+        ],
+        [
+          "aesop",
+          "75d936c7af167cc93fac0d31237682fc2204591d"
+        ],
+        [
+          "batteries",
+          "ed9b316aabe389fec1ef43c3326ab48c7e59be42"
+        ],
+        [
+          "importGraph",
+          "10930f8138f0462dbd744a91fc03a16fae0e046f"
+        ],
+        [
+          "mathlib",
+          "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+        ],
+        [
+          "plausible",
+          "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912"
+        ],
+        [
+          "proofwidgets",
+          "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+        ]
+      ],
+      "lean4export_commit": "6cea97789dc088ea47fcea15692db85685aedac5",
+      "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "schema_version": 1,
+      "task_support_sha256": "sha256:58a80a223dbd7383d92eb2a57b1ec207c0991131a1a1bf24585a4452777c257e",
+      "verification_policy": {
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "static_policy_sha256": "sha256:881edec4c5d015eba055312e94554c8e6db2c5f23336374f483f6500d6e8be13",
+        "version": "fc-verification-policy-v1"
+      },
+      "workspace_template_sha256": "sha256:e67396023f995786c5b89ac5720ae8581c07b4d6a912892386b9437723e1f539"
+    }
+  },
+  "modes": [
+    {
+      "task_id": "fc-v2-math30catalog-source20-7f864f366a15119cd5ccf849-formalized",
+      "task_mode": "formalized",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-math30catalog-source20-7f864f366a15119cd5ccf849-formalized",
+      "challenge_path": "targets/math30catalog-source20/formalized/Challenge.lean",
+      "challenge_sha256": "sha256:278263f39165c2e3b1235a45add3f30fcc634a46d9dcd15c9a47d929b7482096",
+      "published_challenge_sha256": "sha256:278263f39165c2e3b1235a45add3f30fcc634a46d9dcd15c9a47d929b7482096",
+      "task_bundle_sha256": "sha256:b7a2a181d33639015f324af33216da9b4cc5a4c7f089801409a9c51265abc1c7",
+      "computed_bundle_sha256": "sha256:b7a2a181d33639015f324af33216da9b4cc5a4c7f089801409a9c51265abc1c7",
+      "target_type_sha256s": [
+        "sha256:98848fdf241eb10f5c9ca8576ca2084a32adb5e75a155ebbc1eb0c7bf9b22521"
+      ],
+      "source_type_sha256": "sha256:98848fdf241eb10f5c9ca8576ca2084a32adb5e75a155ebbc1eb0c7bf9b22521",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.ResearchTargets.Math30",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "Math30Catalog.source20"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:b9af7f717c642b2a9a17fc5752df98ff2cdfb70ff511b2dae6b949a71d67706f",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:Math30Catalog.source20"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    },
+    {
+      "task_id": "fc-v2-math30catalog-source20-f0d9af6e602babffcd9ca384-counterexample",
+      "task_mode": "counterexample",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-math30catalog-source20-f0d9af6e602babffcd9ca384-counterexample",
+      "challenge_path": "targets/math30catalog-source20/counterexample/Challenge.lean",
+      "challenge_sha256": "sha256:88ed4a91bbfe4ba049cddd2675e1d1df72c0001ce74ecb9a33a2f4fb3a77e7ae",
+      "published_challenge_sha256": "sha256:88ed4a91bbfe4ba049cddd2675e1d1df72c0001ce74ecb9a33a2f4fb3a77e7ae",
+      "task_bundle_sha256": "sha256:d559e2f20d4407d96407f7e737cb4100a600b5bfd8bd23856e1cfd2fa011c582",
+      "computed_bundle_sha256": "sha256:d559e2f20d4407d96407f7e737cb4100a600b5bfd8bd23856e1cfd2fa011c582",
+      "target_type_sha256s": [
+        "sha256:3dfdb18f5a1d1ec655f2139b5e5b344e1bdb4aa156a6f7c375a8346c03b36a65"
+      ],
+      "source_type_sha256": "sha256:98848fdf241eb10f5c9ca8576ca2084a32adb5e75a155ebbc1eb0c7bf9b22521",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.ResearchTargets.Math30",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "Math30Catalog.source20"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:b9af7f717c642b2a9a17fc5752df98ff2cdfb70ff511b2dae6b949a71d67706f",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:Math30Catalog.source20"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    }
+  ],
+  "evidence": {
+    "api_page": {
+      "url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=300",
+      "http_status": 200,
+      "effective_url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=300",
+      "observed_at_utc": "2026-11-26T09:19:49Z",
+      "statuses": [
+        200
+      ],
+      "curl_exit_code": 0
+    },
+    "api_detail_url": "https://conjectures.io/v1/catalog/conjectures/math30catalog-source20",
+    "api_detail_observation": null,
+    "archive_url": "https://codeload.github.com/conjectures-io/conjectures-tasks/tar.gz/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+    "miner_tasks_url": "https://conjectures.io/v1/tasks",
+    "bundle_digest_algorithm": "https://github.com/conjectures-io/conjectures-validator/blob/main/verifier/hashing.py"
+  },
+  "omissions": []
+}

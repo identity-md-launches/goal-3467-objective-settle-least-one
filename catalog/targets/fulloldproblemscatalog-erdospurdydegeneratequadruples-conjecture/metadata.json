@@ -1,0 +1,220 @@
+{
+  "slug": "fulloldproblemscatalog-erdospurdydegeneratequadruples-conjecture",
+  "problem_id": "fc-6adcbe13-erdospurdydegeneratequadruples-conjecture-c8dc97ce7d32e7c66762e746793563ca-problem",
+  "reward_target_id": "fc-target:FullOldProblemsCatalog.ErdosPurdyDegenerateQuadruples.conjecture",
+  "classification": "DIRECT_PROP",
+  "archived_source_theorem": "FullOldProblemsCatalog.ErdosPurdyDegenerateQuadruples.conjecture",
+  "archived_source_module": "FormalConjectures.HistoricalOpen.ErdosPurdyDegenerateQuadruples",
+  "archived_source_path": "FormalConjectures/HistoricalOpen/ErdosPurdyDegenerateQuadruples.lean",
+  "source_revision": "6adcbe13652f4e7c69ad02a783465ae2a99d5cb3",
+  "upstream_base_revision": "7d1a8c9912747679d0093f6d1216420c33ee5ffa",
+  "audit_patch_sha256": "352280407fbbe83e636aa07a5c090aab15c6353c7cd77c0491284cd40df51275",
+  "tasks_revision": "f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+  "source_type_pretty": "FullOldProblems.ErdosPurdyDegenerateQuadruples",
+  "source_references": [
+    "[Source 1](https://users.renyi.hu/~p_erdos/1971-20.pdf)",
+    "[Source 2](https://www.erdosproblems.com/1087)",
+    "[Source 3](https://www.erdosproblems.com/forum/thread/1087)"
+  ],
+  "source_problem_urls": [
+    "https://www.erdosproblems.com/1087",
+    "https://www.erdosproblems.com/forum/thread/1087",
+    "https://users.renyi.hu/~p_erdos/1971-20.pdf"
+  ],
+  "environments_by_sha256": {
+    "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2": {
+      "comparator_commit": "32bd61da1d68fbaa310234964e9b820b03a0f82f",
+      "generator_version": "fc-task-generator-v2.0",
+      "lake_packages": [
+        [
+          "Cli",
+          "2842b9871b04862f944c032e34052cb9448ccb71"
+        ],
+        [
+          "LeanSearchClient",
+          "95e037bfdc31d3916ac615446847fb01960e2719"
+        ],
+        [
+          "Qq",
+          "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334"
+        ],
+        [
+          "aesop",
+          "75d936c7af167cc93fac0d31237682fc2204591d"
+        ],
+        [
+          "batteries",
+          "ed9b316aabe389fec1ef43c3326ab48c7e59be42"
+        ],
+        [
+          "importGraph",
+          "10930f8138f0462dbd744a91fc03a16fae0e046f"
+        ],
+        [
+          "mathlib",
+          "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+        ],
+        [
+          "plausible",
+          "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912"
+        ],
+        [
+          "proofwidgets",
+          "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+        ]
+      ],
+      "lean4export_commit": "6cea97789dc088ea47fcea15692db85685aedac5",
+      "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "schema_version": 1,
+      "task_support_sha256": "sha256:58a80a223dbd7383d92eb2a57b1ec207c0991131a1a1bf24585a4452777c257e",
+      "verification_policy": {
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "static_policy_sha256": "sha256:881edec4c5d015eba055312e94554c8e6db2c5f23336374f483f6500d6e8be13",
+        "version": "fc-verification-policy-v1"
+      },
+      "workspace_template_sha256": "sha256:e67396023f995786c5b89ac5720ae8581c07b4d6a912892386b9437723e1f539"
+    }
+  },
+  "modes": [
+    {
+      "task_id": "fc-v2-erdospurdydegeneratequadruples-conjecture-bbe55c45f9920f09302dffe9-formalized",
+      "task_mode": "formalized",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-erdospurdydegeneratequadruples-conjecture-bbe55c45f9920f09302dffe9-formalized",
+      "challenge_path": "targets/fulloldproblemscatalog-erdospurdydegeneratequadruples-conjecture/formalized/Challenge.lean",
+      "challenge_sha256": "sha256:e35a30da87fc024d8fba8805daeabe1da3cbd15672b88c643946eb0034fb7862",
+      "published_challenge_sha256": "sha256:e35a30da87fc024d8fba8805daeabe1da3cbd15672b88c643946eb0034fb7862",
+      "task_bundle_sha256": "sha256:e933c22ba235ea9371e8b6ce6d01c1f4c21c498ac3f5abb197fb88abe3078e67",
+      "computed_bundle_sha256": "sha256:e933c22ba235ea9371e8b6ce6d01c1f4c21c498ac3f5abb197fb88abe3078e67",
+      "target_type_sha256s": [
+        "sha256:4c1995d161a3dd11565f99b7cb730a85933491292a185fcf09f1452dcb78e481"
+      ],
+      "source_type_sha256": "sha256:4c1995d161a3dd11565f99b7cb730a85933491292a185fcf09f1452dcb78e481",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.HistoricalOpen.ErdosPurdyDegenerateQuadruples",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "FullOldProblemsCatalog.ErdosPurdyDegenerateQuadruples.conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:604852dd8b119938b3ee6be892cfe3a4abbc26b2e0ea06844d4a9b0789a790c9",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:FullOldProblemsCatalog.ErdosPurdyDegenerateQuadruples.conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    },
+    {
+      "task_id": "fc-v2-erdospurdydegeneratequadruples-conjecture-bdbdda41ac95811bfad28990-counterexample",
+      "task_mode": "counterexample",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-erdospurdydegeneratequadruples-conjecture-bdbdda41ac95811bfad28990-counterexample",
+      "challenge_path": "targets/fulloldproblemscatalog-erdospurdydegeneratequadruples-conjecture/counterexample/Challenge.lean",
+      "challenge_sha256": "sha256:7cac67b30226e6e340f7d80d60f537dd840c6cd17bd587fc378f7f96bee27197",
+      "published_challenge_sha256": "sha256:7cac67b30226e6e340f7d80d60f537dd840c6cd17bd587fc378f7f96bee27197",
+      "task_bundle_sha256": "sha256:6b2a1964a468e151c20133ba2f728c7fadbae726f11c0643d2d2fc8fdec03f74",
+      "computed_bundle_sha256": "sha256:6b2a1964a468e151c20133ba2f728c7fadbae726f11c0643d2d2fc8fdec03f74",
+      "target_type_sha256s": [
+        "sha256:de5495d966fc7ba784603b4004cea6e116229bb575eea48c033e2e32c16434b3"
+      ],
+      "source_type_sha256": "sha256:4c1995d161a3dd11565f99b7cb730a85933491292a185fcf09f1452dcb78e481",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.HistoricalOpen.ErdosPurdyDegenerateQuadruples",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "FullOldProblemsCatalog.ErdosPurdyDegenerateQuadruples.conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:604852dd8b119938b3ee6be892cfe3a4abbc26b2e0ea06844d4a9b0789a790c9",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:FullOldProblemsCatalog.ErdosPurdyDegenerateQuadruples.conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    }
+  ],
+  "evidence": {
+    "api_page": {
+      "url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "http_status": 200,
+      "effective_url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "observed_at_utc": "2026-11-26T09:19:48Z",
+      "statuses": [
+        200
+      ],
+      "curl_exit_code": 0
+    },
+    "api_detail_url": "https://conjectures.io/v1/catalog/conjectures/fulloldproblemscatalog-erdospurdydegeneratequadruples-conjecture",
+    "api_detail_observation": null,
+    "archive_url": "https://codeload.github.com/conjectures-io/conjectures-tasks/tar.gz/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+    "miner_tasks_url": "https://conjectures.io/v1/tasks",
+    "bundle_digest_algorithm": "https://github.com/conjectures-io/conjectures-validator/blob/main/verifier/hashing.py"
+  },
+  "omissions": []
+}

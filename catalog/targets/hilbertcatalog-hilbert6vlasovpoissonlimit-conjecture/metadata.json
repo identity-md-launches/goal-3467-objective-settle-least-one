@@ -1,0 +1,222 @@
+{
+  "slug": "hilbertcatalog-hilbert6vlasovpoissonlimit-conjecture",
+  "problem_id": "fc-6adcbe13-hilbert6vlasovpoissonlimit-conjecture-470cb686c86c8a1d79f16ca537da0053-problem",
+  "reward_target_id": "fc-target:HilbertCatalog.Hilbert6VlasovPoissonLimit.conjecture",
+  "classification": "DIRECT_PROP",
+  "archived_source_theorem": "HilbertCatalog.Hilbert6VlasovPoissonLimit.conjecture",
+  "archived_source_module": "FormalConjectures.HistoricalOpen.Hilbert6VlasovPoissonLimit",
+  "archived_source_path": "FormalConjectures/HistoricalOpen/Hilbert6VlasovPoissonLimit.lean",
+  "source_revision": "6adcbe13652f4e7c69ad02a783465ae2a99d5cb3",
+  "upstream_base_revision": "7d1a8c9912747679d0093f6d1216420c33ee5ffa",
+  "audit_patch_sha256": "352280407fbbe83e636aa07a5c090aab15c6353c7cd77c0491284cd40df51275",
+  "tasks_revision": "f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+  "source_type_pretty": "HilbertDrafts.Hilbert6MeanField.VlasovPoissonMeanFieldLimit",
+  "source_references": [
+    "[Hilbert, Mathematical Problems, problem 6](https://mathcs.clarku.edu/~djoyce/hilbert/problems.html#prob6)",
+    "[Jabin, A review of the mean field limits for Vlasov equations](https://www.math.umd.edu/~tadmor/ki_net/pubs/files/review_MF.pdf)",
+    "[Lazarovici and Pickl, A mean field limit for the Vlasov–Poisson system](https://arxiv.org/abs/1502.04608)",
+    "[Serfaty, Mean field limit for Coulomb-type flows](https://arxiv.org/abs/1803.08345)"
+  ],
+  "source_problem_urls": [
+    "https://mathcs.clarku.edu/~djoyce/hilbert/problems.html#prob6",
+    "https://www.math.umd.edu/~tadmor/ki_net/pubs/files/review_MF.pdf",
+    "https://arxiv.org/abs/1502.04608",
+    "https://arxiv.org/abs/1803.08345"
+  ],
+  "environments_by_sha256": {
+    "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2": {
+      "comparator_commit": "32bd61da1d68fbaa310234964e9b820b03a0f82f",
+      "generator_version": "fc-task-generator-v2.0",
+      "lake_packages": [
+        [
+          "Cli",
+          "2842b9871b04862f944c032e34052cb9448ccb71"
+        ],
+        [
+          "LeanSearchClient",
+          "95e037bfdc31d3916ac615446847fb01960e2719"
+        ],
+        [
+          "Qq",
+          "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334"
+        ],
+        [
+          "aesop",
+          "75d936c7af167cc93fac0d31237682fc2204591d"
+        ],
+        [
+          "batteries",
+          "ed9b316aabe389fec1ef43c3326ab48c7e59be42"
+        ],
+        [
+          "importGraph",
+          "10930f8138f0462dbd744a91fc03a16fae0e046f"
+        ],
+        [
+          "mathlib",
+          "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+        ],
+        [
+          "plausible",
+          "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912"
+        ],
+        [
+          "proofwidgets",
+          "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+        ]
+      ],
+      "lean4export_commit": "6cea97789dc088ea47fcea15692db85685aedac5",
+      "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "schema_version": 1,
+      "task_support_sha256": "sha256:58a80a223dbd7383d92eb2a57b1ec207c0991131a1a1bf24585a4452777c257e",
+      "verification_policy": {
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "static_policy_sha256": "sha256:881edec4c5d015eba055312e94554c8e6db2c5f23336374f483f6500d6e8be13",
+        "version": "fc-verification-policy-v1"
+      },
+      "workspace_template_sha256": "sha256:e67396023f995786c5b89ac5720ae8581c07b4d6a912892386b9437723e1f539"
+    }
+  },
+  "modes": [
+    {
+      "task_id": "fc-v2-hilbert6vlasovpoissonlimit-conjecture-7f5a0c08c85d62de0892fb95-formalized",
+      "task_mode": "formalized",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-hilbert6vlasovpoissonlimit-conjecture-7f5a0c08c85d62de0892fb95-formalized",
+      "challenge_path": "targets/hilbertcatalog-hilbert6vlasovpoissonlimit-conjecture/formalized/Challenge.lean",
+      "challenge_sha256": "sha256:748aa456cbe46b1738417bdb449dda510af3f90e109a8a938d443d273b20bd96",
+      "published_challenge_sha256": "sha256:748aa456cbe46b1738417bdb449dda510af3f90e109a8a938d443d273b20bd96",
+      "task_bundle_sha256": "sha256:1f110e0a943aaaebb25e9581db9e7a8ff695bf103b44ef203c9909e6987aa8e4",
+      "computed_bundle_sha256": "sha256:1f110e0a943aaaebb25e9581db9e7a8ff695bf103b44ef203c9909e6987aa8e4",
+      "target_type_sha256s": [
+        "sha256:0272a455c7e66e49c24c4a057161e2308bd2dec410983211ef5b3ddf26f6f81f"
+      ],
+      "source_type_sha256": "sha256:0272a455c7e66e49c24c4a057161e2308bd2dec410983211ef5b3ddf26f6f81f",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.HistoricalOpen.Hilbert6VlasovPoissonLimit",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "HilbertCatalog.Hilbert6VlasovPoissonLimit.conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:bd26d9ab55f387a28483371de198d61bd491fdf9e2a95c2d94b83b2ab51fb6e1",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:HilbertCatalog.Hilbert6VlasovPoissonLimit.conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    },
+    {
+      "task_id": "fc-v2-hilbert6vlasovpoissonlimit-conjecture-ac019f6c5bf36b5128c469bc-counterexample",
+      "task_mode": "counterexample",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-hilbert6vlasovpoissonlimit-conjecture-ac019f6c5bf36b5128c469bc-counterexample",
+      "challenge_path": "targets/hilbertcatalog-hilbert6vlasovpoissonlimit-conjecture/counterexample/Challenge.lean",
+      "challenge_sha256": "sha256:c49765817e78ba3e2c0406fddd5153924513b7e0b5544c785401d083130292a5",
+      "published_challenge_sha256": "sha256:c49765817e78ba3e2c0406fddd5153924513b7e0b5544c785401d083130292a5",
+      "task_bundle_sha256": "sha256:2504c0ce1ba03c843769ae7e297b7884e1df98f78bbbcbea607bf476d9c9d460",
+      "computed_bundle_sha256": "sha256:2504c0ce1ba03c843769ae7e297b7884e1df98f78bbbcbea607bf476d9c9d460",
+      "target_type_sha256s": [
+        "sha256:91e2e4fdac3a7bfefc803b3a6dc378f567923d1189e2724efbd5e9073136eed7"
+      ],
+      "source_type_sha256": "sha256:0272a455c7e66e49c24c4a057161e2308bd2dec410983211ef5b3ddf26f6f81f",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.HistoricalOpen.Hilbert6VlasovPoissonLimit",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "HilbertCatalog.Hilbert6VlasovPoissonLimit.conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:bd26d9ab55f387a28483371de198d61bd491fdf9e2a95c2d94b83b2ab51fb6e1",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:HilbertCatalog.Hilbert6VlasovPoissonLimit.conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    }
+  ],
+  "evidence": {
+    "api_page": {
+      "url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "http_status": 200,
+      "effective_url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "observed_at_utc": "2026-11-26T09:19:48Z",
+      "statuses": [
+        200
+      ],
+      "curl_exit_code": 0
+    },
+    "api_detail_url": "https://conjectures.io/v1/catalog/conjectures/hilbertcatalog-hilbert6vlasovpoissonlimit-conjecture",
+    "api_detail_observation": null,
+    "archive_url": "https://codeload.github.com/conjectures-io/conjectures-tasks/tar.gz/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+    "miner_tasks_url": "https://conjectures.io/v1/tasks",
+    "bundle_digest_algorithm": "https://github.com/conjectures-io/conjectures-validator/blob/main/verifier/hashing.py"
+  },
+  "omissions": []
+}

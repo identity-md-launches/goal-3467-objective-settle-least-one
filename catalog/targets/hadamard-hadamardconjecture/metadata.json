@@ -1,0 +1,218 @@
+{
+  "slug": "hadamard-hadamardconjecture",
+  "problem_id": "fc-6adcbe13-hadamard-hadamardconjecture-d311ab41d7cba56038f6c7efefabc192-problem",
+  "reward_target_id": "fc-target:Hadamard.HadamardConjecture",
+  "classification": "DIRECT_PROP",
+  "archived_source_theorem": "Hadamard.HadamardConjecture",
+  "archived_source_module": "FormalConjectures.Wikipedia.Hadamard",
+  "archived_source_path": "FormalConjectures/Wikipedia/Hadamard.lean",
+  "source_revision": "6adcbe13652f4e7c69ad02a783465ae2a99d5cb3",
+  "upstream_base_revision": "7d1a8c9912747679d0093f6d1216420c33ee5ffa",
+  "audit_patch_sha256": "352280407fbbe83e636aa07a5c090aab15c6353c7cd77c0491284cd40df51275",
+  "tasks_revision": "f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+  "source_type_pretty": "∀ (k : ℕ), ∃ M, Hadamard.IsHadamard M",
+  "source_references": [
+    "[Wikipedia](https://en.wikipedia.org/wiki/Hadamard_matrix#Hadamard_conjecture)",
+    "[Résolution d'une question relative aux déterminants](https://gallica.bnf.fr/ark:/12148/bpt6k486252g/f400.image.r) by *Jacques Hadamard*,  Bull. des sciences math., p.245, 1893"
+  ],
+  "source_problem_urls": [
+    "https://en.wikipedia.org/wiki/Hadamard_matrix#Hadamard_conjecture",
+    "https://gallica.bnf.fr/ark:/12148/bpt6k486252g/f400.image.r"
+  ],
+  "environments_by_sha256": {
+    "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2": {
+      "comparator_commit": "32bd61da1d68fbaa310234964e9b820b03a0f82f",
+      "generator_version": "fc-task-generator-v2.0",
+      "lake_packages": [
+        [
+          "Cli",
+          "2842b9871b04862f944c032e34052cb9448ccb71"
+        ],
+        [
+          "LeanSearchClient",
+          "95e037bfdc31d3916ac615446847fb01960e2719"
+        ],
+        [
+          "Qq",
+          "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334"
+        ],
+        [
+          "aesop",
+          "75d936c7af167cc93fac0d31237682fc2204591d"
+        ],
+        [
+          "batteries",
+          "ed9b316aabe389fec1ef43c3326ab48c7e59be42"
+        ],
+        [
+          "importGraph",
+          "10930f8138f0462dbd744a91fc03a16fae0e046f"
+        ],
+        [
+          "mathlib",
+          "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+        ],
+        [
+          "plausible",
+          "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912"
+        ],
+        [
+          "proofwidgets",
+          "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+        ]
+      ],
+      "lean4export_commit": "6cea97789dc088ea47fcea15692db85685aedac5",
+      "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "schema_version": 1,
+      "task_support_sha256": "sha256:58a80a223dbd7383d92eb2a57b1ec207c0991131a1a1bf24585a4452777c257e",
+      "verification_policy": {
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "static_policy_sha256": "sha256:881edec4c5d015eba055312e94554c8e6db2c5f23336374f483f6500d6e8be13",
+        "version": "fc-verification-policy-v1"
+      },
+      "workspace_template_sha256": "sha256:e67396023f995786c5b89ac5720ae8581c07b4d6a912892386b9437723e1f539"
+    }
+  },
+  "modes": [
+    {
+      "task_id": "fc-v2-hadamard-hadamardconjecture-a12c3650f0d3e8f7b0c132c1-formalized",
+      "task_mode": "formalized",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-hadamard-hadamardconjecture-a12c3650f0d3e8f7b0c132c1-formalized",
+      "challenge_path": "targets/hadamard-hadamardconjecture/formalized/Challenge.lean",
+      "challenge_sha256": "sha256:372dd721dc9c79d0613bd4e6a7b9d9a3c5faba30700dc4263aebfea738e23302",
+      "published_challenge_sha256": "sha256:372dd721dc9c79d0613bd4e6a7b9d9a3c5faba30700dc4263aebfea738e23302",
+      "task_bundle_sha256": "sha256:f17ed230af6a728a3cb42f59112132e73d5d17992240f70a714310e34a51cf34",
+      "computed_bundle_sha256": "sha256:f17ed230af6a728a3cb42f59112132e73d5d17992240f70a714310e34a51cf34",
+      "target_type_sha256s": [
+        "sha256:1c32417f973076d3ebeb9dce9eb3d46ff05049442198902365c0b826f3c6d1c3"
+      ],
+      "source_type_sha256": "sha256:1c32417f973076d3ebeb9dce9eb3d46ff05049442198902365c0b826f3c6d1c3",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.Wikipedia.Hadamard",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "Hadamard.HadamardConjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:ba0dbb3cb69030f94e919cd3c8bc49f31fd9d0d12bf3db4e5fa5de6dd326d6df",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:Hadamard.HadamardConjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    },
+    {
+      "task_id": "fc-v2-hadamard-hadamardconjecture-dcb3049aa815b289eb4a55a9-counterexample",
+      "task_mode": "counterexample",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-hadamard-hadamardconjecture-dcb3049aa815b289eb4a55a9-counterexample",
+      "challenge_path": "targets/hadamard-hadamardconjecture/counterexample/Challenge.lean",
+      "challenge_sha256": "sha256:4105e1ba3271ee637d180fdc969ad257d169482872a9c2892c560d1075286ad6",
+      "published_challenge_sha256": "sha256:4105e1ba3271ee637d180fdc969ad257d169482872a9c2892c560d1075286ad6",
+      "task_bundle_sha256": "sha256:4c92168dac40467000d676fe5be978e0e029a33dae79f922294a1721dcffbfce",
+      "computed_bundle_sha256": "sha256:4c92168dac40467000d676fe5be978e0e029a33dae79f922294a1721dcffbfce",
+      "target_type_sha256s": [
+        "sha256:88cdce8270b998ca311e5a2782f8dd75b4adaf3383c56ff903cc5f6d1b883760"
+      ],
+      "source_type_sha256": "sha256:1c32417f973076d3ebeb9dce9eb3d46ff05049442198902365c0b826f3c6d1c3",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.Wikipedia.Hadamard",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "Hadamard.HadamardConjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:ba0dbb3cb69030f94e919cd3c8bc49f31fd9d0d12bf3db4e5fa5de6dd326d6df",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:Hadamard.HadamardConjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    }
+  ],
+  "evidence": {
+    "api_page": {
+      "url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "http_status": 200,
+      "effective_url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "observed_at_utc": "2026-11-26T09:19:48Z",
+      "statuses": [
+        200
+      ],
+      "curl_exit_code": 0
+    },
+    "api_detail_url": "https://conjectures.io/v1/catalog/conjectures/hadamard-hadamardconjecture",
+    "api_detail_observation": null,
+    "archive_url": "https://codeload.github.com/conjectures-io/conjectures-tasks/tar.gz/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+    "miner_tasks_url": "https://conjectures.io/v1/tasks",
+    "bundle_digest_algorithm": "https://github.com/conjectures-io/conjectures-validator/blob/main/verifier/hashing.py"
+  },
+  "omissions": []
+}

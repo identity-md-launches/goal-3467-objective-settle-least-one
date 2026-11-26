@@ -1,0 +1,7 @@
+{
+  "lean": {"toolchain": "leanprover/lean4:v4.35.0-rc2", "commit": "11acb17ec6b07a8f9e9173e6845197929540936b", "source": "https://github.com/leanprover/lean4.git"},
+  "mathlib": {"commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55", "source": "https://github.com/leanprover-community/mathlib4.git"},
+  "formalConjectures": {"commit": "6adcbe13652f4e7c69ad02a783465ae2a99d5cb3", "source": "https://github.com/google-deepmind/formal-conjectures.git"},
+  "resolvedAt": "2026-11-26",
+  "resolution": "Lean tag via git ls-remote; Mathlib and Formal Conjectures via official GitHub commit API / advertised pinned revision."
+}

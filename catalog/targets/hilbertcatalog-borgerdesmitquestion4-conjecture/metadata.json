@@ -1,0 +1,218 @@
+{
+  "slug": "hilbertcatalog-borgerdesmitquestion4-conjecture",
+  "problem_id": "fc-6adcbe13-borgerdesmitquestion4-conjecture-ef00f60d9fc2dfc0d4b7176e5f688eac-problem",
+  "reward_target_id": "fc-target:HilbertCatalog.BorgerDeSmitQuestion4.conjecture",
+  "classification": "DIRECT_PROP",
+  "archived_source_theorem": "HilbertCatalog.BorgerDeSmitQuestion4.conjecture",
+  "archived_source_module": "FormalConjectures.HistoricalOpen.BorgerDeSmitQuestion4",
+  "archived_source_path": "FormalConjectures/HistoricalOpen/BorgerDeSmitQuestion4.lean",
+  "source_revision": "6adcbe13652f4e7c69ad02a783465ae2a99d5cb3",
+  "upstream_base_revision": "7d1a8c9912747679d0093f6d1216420c33ee5ffa",
+  "audit_patch_sha256": "352280407fbbe83e636aa07a5c090aab15c6353c7cd77c0491284cd40df51275",
+  "tasks_revision": "f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+  "source_type_pretty": "HilbertDrafts.Hilbert12Lambda.BorgerDeSmitQuestion4",
+  "source_references": [
+    "[Borger and de Smit, Explicit class field theory and the algebraic geometry of Λ-rings](https://arxiv.org/abs/1809.02295)",
+    "[Gurney, Elliptic curves with complex multiplication and Λ-structures](https://arxiv.org/abs/1710.08674)"
+  ],
+  "source_problem_urls": [
+    "https://arxiv.org/abs/1809.02295",
+    "https://arxiv.org/abs/1710.08674"
+  ],
+  "environments_by_sha256": {
+    "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2": {
+      "comparator_commit": "32bd61da1d68fbaa310234964e9b820b03a0f82f",
+      "generator_version": "fc-task-generator-v2.0",
+      "lake_packages": [
+        [
+          "Cli",
+          "2842b9871b04862f944c032e34052cb9448ccb71"
+        ],
+        [
+          "LeanSearchClient",
+          "95e037bfdc31d3916ac615446847fb01960e2719"
+        ],
+        [
+          "Qq",
+          "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334"
+        ],
+        [
+          "aesop",
+          "75d936c7af167cc93fac0d31237682fc2204591d"
+        ],
+        [
+          "batteries",
+          "ed9b316aabe389fec1ef43c3326ab48c7e59be42"
+        ],
+        [
+          "importGraph",
+          "10930f8138f0462dbd744a91fc03a16fae0e046f"
+        ],
+        [
+          "mathlib",
+          "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+        ],
+        [
+          "plausible",
+          "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912"
+        ],
+        [
+          "proofwidgets",
+          "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+        ]
+      ],
+      "lean4export_commit": "6cea97789dc088ea47fcea15692db85685aedac5",
+      "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "schema_version": 1,
+      "task_support_sha256": "sha256:58a80a223dbd7383d92eb2a57b1ec207c0991131a1a1bf24585a4452777c257e",
+      "verification_policy": {
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "static_policy_sha256": "sha256:881edec4c5d015eba055312e94554c8e6db2c5f23336374f483f6500d6e8be13",
+        "version": "fc-verification-policy-v1"
+      },
+      "workspace_template_sha256": "sha256:e67396023f995786c5b89ac5720ae8581c07b4d6a912892386b9437723e1f539"
+    }
+  },
+  "modes": [
+    {
+      "task_id": "fc-v2-borgerdesmitquestion4-conjecture-041e6fa4ab92491897471428-formalized",
+      "task_mode": "formalized",
+      "attempts": 0,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-borgerdesmitquestion4-conjecture-041e6fa4ab92491897471428-formalized",
+      "challenge_path": "targets/hilbertcatalog-borgerdesmitquestion4-conjecture/formalized/Challenge.lean",
+      "challenge_sha256": "sha256:411ed5f30caf56f1373f82e0a2b2647e01af58944ecc1c5c2e2bff2f7ea0a2a3",
+      "published_challenge_sha256": "sha256:411ed5f30caf56f1373f82e0a2b2647e01af58944ecc1c5c2e2bff2f7ea0a2a3",
+      "task_bundle_sha256": "sha256:0b69972244fd77ab55471e8e15cfc8676fe3d909f142eb72c73d9690ceaad82f",
+      "computed_bundle_sha256": "sha256:0b69972244fd77ab55471e8e15cfc8676fe3d909f142eb72c73d9690ceaad82f",
+      "target_type_sha256s": [
+        "sha256:db5f471ae9e5e35a90ce01af0024b715cb3149085406dbeb3cbc3e488cf2c27d"
+      ],
+      "source_type_sha256": "sha256:db5f471ae9e5e35a90ce01af0024b715cb3149085406dbeb3cbc3e488cf2c27d",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.HistoricalOpen.BorgerDeSmitQuestion4",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "HilbertCatalog.BorgerDeSmitQuestion4.conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:d6568fb8e21bf8c1070348af0500eb02f92b799914aa35090a7073284b38daad",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:HilbertCatalog.BorgerDeSmitQuestion4.conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    },
+    {
+      "task_id": "fc-v2-borgerdesmitquestion4-conjecture-d5b8b65601e2596acde8e5a8-counterexample",
+      "task_mode": "counterexample",
+      "attempts": 1,
+      "bundle_url": "https://github.com/conjectures-io/conjectures-tasks/tree/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8/versions/fc-v2-borgerdesmitquestion4-conjecture-d5b8b65601e2596acde8e5a8-counterexample",
+      "challenge_path": "targets/hilbertcatalog-borgerdesmitquestion4-conjecture/counterexample/Challenge.lean",
+      "challenge_sha256": "sha256:1d6971711340d6a12a0340cd0aecd01e7c82a6bf70b862dafed3627cb1f2944e",
+      "published_challenge_sha256": "sha256:1d6971711340d6a12a0340cd0aecd01e7c82a6bf70b862dafed3627cb1f2944e",
+      "task_bundle_sha256": "sha256:ceaeb04472093f718aff437f3b347ed8c03fbd4811f1152a326c9e625a77a1dc",
+      "computed_bundle_sha256": "sha256:ceaeb04472093f718aff437f3b347ed8c03fbd4811f1152a326c9e625a77a1dc",
+      "target_type_sha256s": [
+        "sha256:ad3609687c329571304840852e2cab9e816fe91e67cf6e3ec9b9d068fe7eee70"
+      ],
+      "source_type_sha256": "sha256:db5f471ae9e5e35a90ce01af0024b715cb3149085406dbeb3cbc3e488cf2c27d",
+      "imports": [
+        "Mathlib",
+        "FormalConjectures.HistoricalOpen.BorgerDeSmitQuestion4",
+        "TaskSupport"
+      ],
+      "machine_contract": {
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "target_theorem": "Bounty.target",
+        "theorem_names": [
+          "Bounty.target"
+        ],
+        "definition_names": [],
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "forbidden_dependencies": [
+          "HilbertCatalog.BorgerDeSmitQuestion4.conjecture"
+        ],
+        "timeout_seconds": 14400,
+        "max_submission_bytes": 31457280,
+        "adapter_version": 2,
+        "answer_policy": {},
+        "enable_nanoda": false,
+        "dependency_identity_sha256": "sha256:d6568fb8e21bf8c1070348af0500eb02f92b799914aa35090a7073284b38daad",
+        "environment_identity_sha256": "sha256:99d8786c19a5df8bd927a0735e11c39cd40849596933134f685ed74f0b43b3f2",
+        "known_proof_collisions": [],
+        "max_bundle_bytes": 33554432,
+        "max_submission_lexical_tokens": 5000000,
+        "max_submission_lexical_tokens_evidence": "https://github.com/conjectures-io/conjectures-validator/blob/main/docs/MINER.md#2-write-your-proof",
+        "bundle_format": "conjectures-submission/v1",
+        "reward_target_id": "fc-target:HilbertCatalog.BorgerDeSmitQuestion4.conjecture"
+      },
+      "checks": {
+        "challenge_digest_matches": true,
+        "all_trusted_file_hashes_match": true,
+        "bundle_digest_matches_api_and_allowlist": true,
+        "target_type_commitments_agree": true,
+        "identities_agree": true,
+        "pinned_toolchain_agrees": true
+      }
+    }
+  ],
+  "evidence": {
+    "api_page": {
+      "url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "http_status": 200,
+      "effective_url": "https://conjectures.io/v1/catalog/conjectures?limit=100&offset=200",
+      "observed_at_utc": "2026-11-26T09:19:48Z",
+      "statuses": [
+        200
+      ],
+      "curl_exit_code": 0
+    },
+    "api_detail_url": "https://conjectures.io/v1/catalog/conjectures/hilbertcatalog-borgerdesmitquestion4-conjecture",
+    "api_detail_observation": null,
+    "archive_url": "https://codeload.github.com/conjectures-io/conjectures-tasks/tar.gz/f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8",
+    "miner_tasks_url": "https://conjectures.io/v1/tasks",
+    "bundle_digest_algorithm": "https://github.com/conjectures-io/conjectures-validator/blob/main/verifier/hashing.py"
+  },
+  "omissions": []
+}

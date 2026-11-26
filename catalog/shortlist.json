@@ -1,0 +1,24 @@
+{
+  "screening_status": "PROVISIONAL",
+  "literature": "UNVERIFIED",
+  "candidates": [
+    {"slug":"erdos647-erdos-647","lead":"The displayed type uses a supremum with no visible m < n restriction, while the source summary takes a maximum over m < n. Compare elaborated binder types and coercions. Possible formalization defect."},
+    {"slug":"erdos458-erdos-458","lead":"The Lean type quantifies over every k : ℕ, while the source starts at k ≥ 1. Check Nat.nth indexing and the initial LCM values. Possible indexing defect only if the effective domains differ."},
+    {"slug":"erdos686-erdos-686-variants-four","lead":"The ratio is fixed at 4. For a bounded witness screen use exact cross multiplication and the explicit k ≥ 2 and m ≥ n + k constraints."},
+    {"slug":"erdos686-erdos-686-variants-twenty-five","lead":"The separate ratio-25 target permits a fixed-ratio integer search. A bounded negative search would leave the unbounded existential open."},
+    {"slug":"erdos699-erdos-699","lead":"For any concrete n the full i,j range is finite, and the prime condition can be screened by factoring the gcd of two binomial coefficients."},
+    {"slug":"erdos287-erdos-287","lead":"Any refuting denominator tuple has consecutive gaps at most 2 and reciprocal sum exactly 1. This restricts a finite search at each chosen length."},
+    {"slug":"erdos373-erdos-373-variants-maximal-solution","lead":"The exact displayed bound is 16. Inspect the explicit listed tuple and use factorial divisibility to constrain a larger witness screen."},
+    {"slug":"erdos406-erdos-406-variants-one-two","lead":"The bound is 2^15 and the digit alphabet is fixed to {1,2}. Larger exponents give cheap base-three counterexample checks."},
+    {"slug":"erdos49-erdos-49-variants-primes-maximal","lead":"The exact claim is equality for every N ≥ 2. Evaluate or bound the finite extremal function in the first few allowed cases to screen for a counterexample."},
+    {"slug":"erdos366-erdos-366","lead":"A single positive n suffices, with factorization certificates checking the adjacent 2-full and 3-full conditions."},
+    {"slug":"erdos324-erdos-324-variants-quintic","lead":"A collision among sums of two fifth powers would refute this fixed-degree injectivity target. Confirm the pair domain and a < b in the pinned source."},
+    {"slug":"erdos835-erdos-835","lead":"For fixed small k > 2 the coloring constraints are finite on k-subsets of a 2k-element ground set. A satisfying assignment would directly address the existential."}
+  ],
+  "alternates": [
+    {"slug":"erdos141-erdos-141-variants-eleven","lead":"The target fixes the length at 11. A concrete witness requires checking both primality and the consecutive-prime constraint."},
+    {"slug":"erdos373-erdos-373-variants-suranyi","lead":"The asserted singleton is (10,7,6). Nontrivial larger triples would give finite refutations with clear factorial certificates."},
+    {"slug":"erdos723-erdos-723-variants-eq-12","lead":"The order is fixed at 12. A finite incidence witness would settle the existence direction, though that search could be very large."},
+    {"slug":"math30catalog-source16","lead":"The catalog summary fixes complex 4×4 matrix multiplication and a 47-product limit. Inspect the exact witness type and available algorithms in that scope."}
+  ]
+}

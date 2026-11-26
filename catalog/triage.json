@@ -1,0 +1,1670 @@
+[
+  {
+    "slug": "artinprimitiverootsconjecture-artin-primitive-roots-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "borsuk-borsuk-conjecture-four",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "brocard-brocard-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "bunyakovsky-bunyakovsky-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "carmichaeltotient-charmichaeltotient",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "classnumberproblem-class-number-problem",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "dickson-dickson-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos10-erdos-10",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos100-erdos-100",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1003-erdos-1003",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos102-erdos-102",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos103-erdos-103",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos104-erdos-104",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1049-erdos-1049",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1056-erdos-1056",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1060-erdos-1060-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos107-erdos-107",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1072-erdos-1072-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1072-erdos-1072-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1073-erdos-1073",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1082-erdos-1082-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1085-erdos-1085-variants-upper-d3",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1094-erdos-1094",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1095-erdos-1095-variants-log-istheta",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1095-erdos-1095-variants-lower-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos11-erdos-11",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1101-erdos-1101-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1106-erdos-1106-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1107-erdos-1107",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1108-erdos-1108-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1113-erdos-1113-variants-filaseta-finch-kozek",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1135-erdos-1135",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1137-erdos-1137",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1142-erdos-1142",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1175-erdos-1175",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1192-erdos-1192",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos120-erdos-120",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1203-erdos-1203",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos1209-erdos-1209-parts-iii-d",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos124-erdos124-ne-zero",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos126-erdos-126-variants-islittleo",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos128-erdos-128",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos137-erdos-137-variants-multiple-powerful-factors",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos141-erdos-141-variants-eleven",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos145-erdos-145",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos151-erdos-151",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos153-erdos-153",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos155-erdos-155",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos158-erdos-158",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos159-erdos-159",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos168-erdos-168-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos17-erdos-17",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos19-erdos-19",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos200-erdos-200",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos208-erdos-208-variants-log-bound",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos212-erdos-212",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos213-erdos-213",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos218-erdos-218-variants-ge",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos218-erdos-218-variants-infinite-equal-prime-gap",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos218-erdos-218-variants-le",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos23-erdos-23",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos233-erdos-233",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos234-erdos-234",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos236-erdos-236",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos238-erdos-238",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos241-erdos-241-variants-generalization",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos242-erdos-242-variants-schinzel-generalization",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos243-erdos-243",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos244-erdos-244",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos247-erdos-247",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos249-erdos-249",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos25-erdos-25",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos251-erdos-251",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos257-erdos-257",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos263-erdos-263-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos264-erdos-264-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos274-herzog-schonheim",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos28-erdos-28",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos287-erdos-287",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos291-erdos-291-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos291-erdos-291-variants-shiu-heuristic-density-zero",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos295-erdos-295",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos30-erdos-30",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos307-erdos-307",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos311-erdos-311",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos313-erdos-313-variants-primary-pseudoperfect-are-infinite",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos317-erdos-317-variants-claim2",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos32-erdos-32",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos322-erdos-322",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos323-erdos-323-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos323-erdos-323-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos323-erdos-323-variants-k-gt-2",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos324-erdos-324-variants-quintic",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos325-erdos-325",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos340-erdos-340",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos340-erdos-340-variants-sub-hasposdensity",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos357-erdos-357-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos357-erdos-357-variants-infinite-set-density",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos357-erdos-357-variants-infinite-set-sum",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos357-erdos-357-variants-monotone-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos359-erdos-359-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos359-erdos-359-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos359-erdos-359-variants-isgoodfor-1-asymptotic",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos364-erdos-364",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos364-erdos-364-variants-strong",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos366-erdos-366",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos373-erdos-373-variants-maximal-solution",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos373-erdos-373-variants-suranyi",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos375-erdos-375",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos376-erdos-376",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos383-erdos-383",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos385-erdos-385-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos386-erdos-386-variants-two",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos388-erdos-388",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos389-erdos-389",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos39-erdos-39",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos396-erdos-396",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos398-erdos-398",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos400-erdos-400-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos406-erdos-406-variants-one-two",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos409-erdos-409-variants-sigma-termination",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos41-erdos-41",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos410-erdos-410",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos412-erdos-412",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos413-erdos-413-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos414-erdos-414",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos422-erdos-422",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos423-erdos-423",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos428-erdos-428",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos430-erdos-430",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos44-erdos-44",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos445-erdos-445",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos454-erdos-454",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos455-erdos-455",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos458-erdos-458",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos461-erdos-461",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos463-erdos-463",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos467-erdos-467",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos472-erdos-472",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos478-erdos-478",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos479-erdos-479",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos483-erdos-483",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos49-erdos-49-variants-primes-maximal",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos495-erdos-495",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos5-erdos-5",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos50-erdos-50",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos51-erdos-51",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos517-erdos-517",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos52-erdos-52",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos545-erdos-545",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos59-erdos-59-variants-big-o",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos600-erdos-600-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos61-erdos-61",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos617-erdos-617",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos647-erdos-647",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos65-erdos-65-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos66-erdos-66",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos672-erdos-672",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos677-erdos-677",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos68-erdos-68",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos680-erdos-680-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos680-erdos-680-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos681-erdos-681",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos686-erdos-686-variants-four",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos686-erdos-686-variants-twenty-five",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos688-erdos-688-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos695-erdos-695",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos695-erdos-695-variants-upperbound",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos699-erdos-699",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos7-erdos-7",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos70-erdos-70",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos723-erdos-723-variants-eq-12",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos749-erdos-749",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos770-erdos-770-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos770-erdos-770-variants-three",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos774-erdos-774",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos779-erdos-779",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos78-erdos-78",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos789-erdos-789-variants-sq",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos80-erdos-80-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos812-erdos-812-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos82-erdos-82",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos828-erdos-828",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos828-erdos-828-variants-lehmer-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos829-erdos-829",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos835-erdos-835",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos849-erdos-849",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos85-erdos-85",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos853-erdos-853-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos853-erdos-853-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos86-erdos-86",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos87-erdos-87-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos873-erdos-873",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos885-erdos-885",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos886-erdos-886",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos889-erdos-889",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos889-erdos-889-variants-general",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos89-erdos-89",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos890-erdos-890-parts-a",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos890-erdos-890-parts-b",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos891-erdos-891",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos893-erdos-893",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos9-erdos-9",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos91-erdos-91",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos912-erdos-912",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos912-erdos-912-variants-tao",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos913-erdos-913-variants-infinite-many-8p-sq-sub-one-primes",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos930-erdos-930",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos931-erdos-931",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos932-erdos-932",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos933-erdos-933",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos936-erdos-936-variants-factorial-add-one",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos936-erdos-936-variants-factorial-sub-one",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos936-erdos-936-variants-two-pow-add-one",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos936-erdos-936-variants-two-pow-sub-one",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos942-erdos-942",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos943-erdos-943",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos945-erdos-945",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos949-erdos-949",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos950-erdos-950-parts-i",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos950-erdos-950-parts-ii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos950-erdos-950-parts-iii",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos951-erdos-951",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos962-erdos-962",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos972-erdos-972",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos975-erdos-975",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos979-erdos-979",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos98-erdos-98",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos982-erdos-982",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "erdos99-erdos-99",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fermat-infinite-fermat-primes",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-bergefulkerson-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-chvataltoughness-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-erdospurdydegeneratequadruples-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-hajoscycledecomposition-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-kotzigperfectfactorization-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-lovaszhamiltonpath-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-marcusblockpermanent-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-marcusdeoliveira-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-minkowskiinhomogeneousproduct-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-riddellerdosprogressionratio-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-sidonsubsetasymptotic-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-tuttefiveflow-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-tuttethreeflow-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-vizingindependence-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "fulloldproblemscatalog-wanghadamardpermanentnonvanishing-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "gausscircleproblem-error-isbigo",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "goldbachconjecture-goldbach",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "goormaghtigh-goormaghtigh-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "hadamard-hadamardconjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "hardylittlewood-first-hardy-littlewood-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "hardylittlewood-second-hardy-littlewood-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "hilbertcatalog-borgerdesmitquestion4-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "hilbertcatalog-hilbert12lambdageometric-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "hilbertcatalog-hilbert13-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "hilbertcatalog-hilbert16quinticsurfaces-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "hilbertcatalog-hilbert6vlasovpoissonlimit-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "hilbertcatalog-rankoneabelianstark-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "inscribedsquare-inscribed-square-problem",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "inversegalois-inverse-galois-problem",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "irrational-irrational-eulermascheroniconstant",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "kummervandiver-kummer-vandiver",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "legendreconjecture-legendre-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "lehmermahlermeasureproblem-lehmer-mahler-measure-problem",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "lehmertotient-lehmer-totient",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "lemoine-lemoine-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "math30catalog-source16",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "math30catalog-source20",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "math30catalog-source21",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "mersenne-catalans-mersenne-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "mersenne-infinitely-many-mersenne-primes",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "normalnumber-pi-normal-base-ten",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "oppermann-oppermann-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "perfectnumbers-odd-perfect-number-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "pollocksconjecture-pollock-tetrahedral",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "primesandperfectsquares-infinite-prime-sq-add-one",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "regularprimes-regularprime-conjecture",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  },
+  {
+    "slug": "twinprimes-twin-primes",
+    "status": "NOT_INDIVIDUALLY_TRIAGED",
+    "class": null,
+    "literature": "UNVERIFIED"
+  }
+]
